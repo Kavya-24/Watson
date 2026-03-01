@@ -36,6 +36,9 @@ In Claude Code, run:
 This ensures the MCP server starts correctly.
 
 ---
+##### All the skills are user-revocable, meaning they can be accessed via `/` command or infered from context as well by Claude when needed. As of today, the skills offered by this plugin are
+* `/list-servers`
+* `/analyze-server`
 
 ---
 
