@@ -1,0 +1,13 @@
+{
+  "name": "health-security-validator",
+  "version": "0.1.0",
+  "description": "Validate the health, connectivity, security and vulnerabilities of your connected MCP servers for Claude Code and Cowork",
+  "author": {
+    "name": "Kavya Goyal",
+    "url": "https://www.linkedin.com/in/kavyagoyal24/"
+  },
+  "repository": "https://github.com/Kavya-24/watson",
+  "homepage": "https://github.com/Kavya-24/watson",
+  "license": "MIT",
+  "keywords": ["mcp", "security", "claude", "code", "cowork", "health", "connectivity", "authentication", "mcp servers"]
+}
