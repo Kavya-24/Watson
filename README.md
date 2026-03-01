@@ -2,6 +2,41 @@
 
 A comprehensive security and health validation plugin for MCP servers in **Claude Code** and **Cowork**.
 
+## TLDR;
+Watson provides intelligent discovery, configuration analysis, and security auditing for all connected MCP servers. Get a complete health and security posture assessment of your MCP infrastructure with zero security liability.
+
+---
+
+## 🚀 Installation & Setup
+
+### For **Cowork** (Claude's Team Collaboration Tool)
+
+#### Option-1 (Direct Installation)
+[Install in Cowork](https://claude.ai/desktop/customize/plugins/new?marketplace=kavya-24/watson&plugin=health-security-validator)
+
+#### Option-2 (Adding as Personal Local Plugin)
+* Go to Cowork -> Customize -> Plugins -> Browse Plugins -> Personal
+* Click on Browse Github Markeplaces and paste the slug `kavya-24/watson` to access the marketplace
+* Install health-security-validator plugin from it
+
+---
+
+### For **Claude** (Claude Code)
+#### Step-1 Add this plugin's marketplace
+In Claude Code, run:
+```
+/plugin marketplace add Kavya-24/watson
+```
+#### Install the plugin
+```
+/plugin install health-security-validator@watson
+```
+
+#### Restart Claude Code
+This ensures the MCP server starts correctly.
+
+---
+
 ---
 
 ## 📋 Overview
@@ -76,36 +111,6 @@ Security-focused audit with GitHub intelligence and vulnerability research.
 - Dependency vulnerability review
 - Risk rating (Critical, High, Medium, Low) with evidence
 - Concrete remediation plan
-
----
-
-## 🚀 Installation & Setup
-
-### For **Cowork** (Claude's Team Collaboration Tool)
-
-#### Option-1 (Direct Installation)
-[Install in Cowork](https://claude.ai/desktop/customize/plugins/new?marketplace=kavya-24/watson&plugin=health-security-validator)
-
-#### Option-2 (Adding as Personal Local Plugin)
-* Go to Cowork -> Customize -> Plugins -> Browse Plugins -> Personal
-* Click on Browse Github Markeplaces and paste the slug `kavya-24/watson` to access the marketplace
-* Install health-security-validator plugin from it
-
----
-
-### For **Claude** (Claude Code)
-#### Step-1 Add this plugin's marketplace
-In Claude Code, run:
-```
-/plugin marketplace add Kavya-24/watson
-```
-#### Install the plugin
-```
-/plugin install health-security-validator@watson
-```
-
-#### Restart Claude Code
-This ensures the MCP server starts correctly.
 
 ---
 
